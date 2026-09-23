@@ -1,0 +1,67 @@
+{
+    "repositorio": "flask",
+    "total_commits": 5598,
+    "bus_factor_50_porcento": 2,
+    "top_contribuidores": [
+        {
+            "author": "David Lord",
+            "commit_count": 1860,
+            "cumulative_sum": 1860,
+            "cumulative_percentage": 0.3322615219721329
+        },
+        {
+            "author": "Armin Ronacher",
+            "commit_count": 1219,
+            "cumulative_sum": 3079,
+            "cumulative_percentage": 0.5500178635226867
+        },
+        {
+            "author": "Markus Unterwaditzer",
+            "commit_count": 274,
+            "cumulative_sum": 3353,
+            "cumulative_percentage": 0.598963915684173
+        },
+        {
+            "author": "Ron DuPlain",
+            "commit_count": 122,
+            "cumulative_sum": 3475,
+            "cumulative_percentage": 0.6207574133619149
+        },
+        {
+            "author": "Kenneth Reitz",
+            "commit_count": 116,
+            "cumulative_sum": 3591,
+            "cumulative_percentage": 0.6414790996784566
+        },
+        {
+            "author": "Grey Li",
+            "commit_count": 108,
+            "cumulative_sum": 3699,
+            "cumulative_percentage": 0.6607717041800643
+        },
+        {
+            "author": "dependabot-preview[bot]",
+            "commit_count": 91,
+            "cumulative_sum": 3790,
+            "cumulative_percentage": 0.6770275098249374
+        },
+        {
+            "author": "Daniel Neuhäuser",
+            "commit_count": 70,
+            "cumulative_sum": 3860,
+            "cumulative_percentage": 0.6895319757056092
+        },
+        {
+            "author": "dependabot[bot]",
+            "commit_count": 61,
+            "cumulative_sum": 3921,
+            "cumulative_percentage": 0.7004287245444801
+        },
+        {
+            "author": "pgjones",
+            "commit_count": 52,
+            "cumulative_sum": 3973,
+            "cumulative_percentage": 0.7097177563415505
+        }
+    ]
+}
