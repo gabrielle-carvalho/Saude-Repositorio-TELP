@@ -1,0 +1,67 @@
+{
+    "repositorio": "slam_toolbox",
+    "total_commits": 851,
+    "bus_factor_50_porcento": 2,
+    "top_contribuidores": [
+        {
+            "author": "stevemacenski",
+            "commit_count": 317,
+            "cumulative_sum": 317,
+            "cumulative_percentage": 0.372502937720329
+        },
+        {
+            "author": "Steve Macenski",
+            "commit_count": 141,
+            "cumulative_sum": 458,
+            "cumulative_percentage": 0.5381903642773208
+        },
+        {
+            "author": "Steven Macenski",
+            "commit_count": 91,
+            "cumulative_sum": 549,
+            "cumulative_percentage": 0.645123384253819
+        },
+        {
+            "author": "bhaskara",
+            "commit_count": 34,
+            "cumulative_sum": 583,
+            "cumulative_percentage": 0.6850763807285546
+        },
+        {
+            "author": "Michael Ferguson",
+            "commit_count": 21,
+            "cumulative_sum": 604,
+            "cumulative_percentage": 0.7097532314923619
+        },
+        {
+            "author": "Marc Alban",
+            "commit_count": 19,
+            "cumulative_sum": 623,
+            "cumulative_percentage": 0.7320799059929495
+        },
+        {
+            "author": "PGotzmann",
+            "commit_count": 18,
+            "cumulative_sum": 641,
+            "cumulative_percentage": 0.7532314923619271
+        },
+        {
+            "author": "Tobias Fischer",
+            "commit_count": 14,
+            "cumulative_sum": 655,
+            "cumulative_percentage": 0.7696827262044653
+        },
+        {
+            "author": "Christen Lofland",
+            "commit_count": 6,
+            "cumulative_sum": 661,
+            "cumulative_percentage": 0.7767332549941246
+        },
+        {
+            "author": "Fabrizio Bottarel",
+            "commit_count": 5,
+            "cumulative_sum": 666,
+            "cumulative_percentage": 0.782608695652174
+        }
+    ]
+}

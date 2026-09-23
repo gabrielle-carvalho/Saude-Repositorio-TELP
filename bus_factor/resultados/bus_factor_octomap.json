@@ -1,0 +1,67 @@
+{
+    "repositorio": "octomap",
+    "total_commits": 917,
+    "bus_factor_50_porcento": 1,
+    "top_contribuidores": [
+        {
+            "author": "Armin Hornung",
+            "commit_count": 594,
+            "cumulative_sum": 594,
+            "cumulative_percentage": 0.6477644492911668
+        },
+        {
+            "author": "Kai Wurm",
+            "commit_count": 160,
+            "cumulative_sum": 754,
+            "cumulative_percentage": 0.822246455834242
+        },
+        {
+            "author": "Christoph Sprunk",
+            "commit_count": 25,
+            "cumulative_sum": 779,
+            "cumulative_percentage": 0.8495092693565977
+        },
+        {
+            "author": "Wolfgang Merkt",
+            "commit_count": 14,
+            "cumulative_sum": 793,
+            "cumulative_percentage": 0.8647764449291166
+        },
+        {
+            "author": "François-Michel De Rainville",
+            "commit_count": 13,
+            "cumulative_sum": 806,
+            "cumulative_percentage": 0.8789531079607416
+        },
+        {
+            "author": "Joerg Mueller",
+            "commit_count": 13,
+            "cumulative_sum": 819,
+            "cumulative_percentage": 0.8931297709923665
+        },
+        {
+            "author": "Jamie Snape",
+            "commit_count": 6,
+            "cumulative_sum": 825,
+            "cumulative_percentage": 0.8996728462377317
+        },
+        {
+            "author": "Federico Ferri",
+            "commit_count": 6,
+            "cumulative_sum": 831,
+            "cumulative_percentage": 0.906215921483097
+        },
+        {
+            "author": "Juhani Numminen",
+            "commit_count": 4,
+            "cumulative_sum": 835,
+            "cumulative_percentage": 0.910577971646674
+        },
+        {
+            "author": "Guilhem Saurel",
+            "commit_count": 3,
+            "cumulative_sum": 838,
+            "cumulative_percentage": 0.9138495092693566
+        }
+    ]
+}
