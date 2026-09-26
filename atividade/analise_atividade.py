@@ -24,7 +24,7 @@ for nome, caminho in REPOS.items():
     dados = []
     # Pega os commits de todas as branches remotas
     try:
-        commits = repo.iter_commits('--all')
+        commits = repo.iter_commits(all=True)
     except Exception:
         commits = repo.iter_commits('HEAD')
 
@@ -40,7 +40,8 @@ for nome, caminho in REPOS.items():
     df = pd.DataFrame(dados)
     
     # Conversão segura para datetime e remoção de fuso horário
-    df['date'] = pd.to_datetime(df['date'], errors='coerce')
+    df['date'] = pd.to_datetime(df['date'], errors='coerce', utc=True)
+    
     if df['date'].dt.tz is not None:
         df['date'] = df['date'].dt.tz_localize(None)
         
