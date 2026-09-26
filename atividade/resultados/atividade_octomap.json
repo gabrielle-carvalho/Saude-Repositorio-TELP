@@ -1,7 +1,607 @@
 [
     {
-        "year_month_str": "2026-09",
+        "year_month_str": "2009-09",
+        "unique_contributors": 2,
+        "commit_count": 29
+    },
+    {
+        "year_month_str": "2009-10",
+        "unique_contributors": 1,
+        "commit_count": 7
+    },
+    {
+        "year_month_str": "2009-11",
+        "unique_contributors": 1,
+        "commit_count": 4
+    },
+    {
+        "year_month_str": "2009-12",
+        "unique_contributors": 2,
+        "commit_count": 23
+    },
+    {
+        "year_month_str": "2010-01",
+        "unique_contributors": 2,
+        "commit_count": 19
+    },
+    {
+        "year_month_str": "2010-02",
+        "unique_contributors": 2,
+        "commit_count": 3
+    },
+    {
+        "year_month_str": "2010-03",
+        "unique_contributors": 4,
+        "commit_count": 12
+    },
+    {
+        "year_month_str": "2010-04",
+        "unique_contributors": 3,
+        "commit_count": 10
+    },
+    {
+        "year_month_str": "2010-06",
+        "unique_contributors": 2,
+        "commit_count": 4
+    },
+    {
+        "year_month_str": "2010-07",
+        "unique_contributors": 1,
+        "commit_count": 4
+    },
+    {
+        "year_month_str": "2010-08",
+        "unique_contributors": 2,
+        "commit_count": 27
+    },
+    {
+        "year_month_str": "2010-09",
+        "unique_contributors": 1,
+        "commit_count": 2
+    },
+    {
+        "year_month_str": "2010-10",
+        "unique_contributors": 2,
+        "commit_count": 4
+    },
+    {
+        "year_month_str": "2010-11",
+        "unique_contributors": 1,
+        "commit_count": 6
+    },
+    {
+        "year_month_str": "2011-01",
+        "unique_contributors": 2,
+        "commit_count": 14
+    },
+    {
+        "year_month_str": "2011-02",
+        "unique_contributors": 3,
+        "commit_count": 12
+    },
+    {
+        "year_month_str": "2011-03",
+        "unique_contributors": 3,
+        "commit_count": 13
+    },
+    {
+        "year_month_str": "2011-06",
+        "unique_contributors": 2,
+        "commit_count": 21
+    },
+    {
+        "year_month_str": "2011-07",
+        "unique_contributors": 1,
+        "commit_count": 10
+    },
+    {
+        "year_month_str": "2011-08",
+        "unique_contributors": 3,
+        "commit_count": 67
+    },
+    {
+        "year_month_str": "2011-09",
+        "unique_contributors": 2,
+        "commit_count": 14
+    },
+    {
+        "year_month_str": "2011-10",
+        "unique_contributors": 1,
+        "commit_count": 6
+    },
+    {
+        "year_month_str": "2011-11",
+        "unique_contributors": 2,
+        "commit_count": 9
+    },
+    {
+        "year_month_str": "2011-12",
+        "unique_contributors": 2,
+        "commit_count": 7
+    },
+    {
+        "year_month_str": "2012-01",
+        "unique_contributors": 1,
+        "commit_count": 8
+    },
+    {
+        "year_month_str": "2012-02",
+        "unique_contributors": 2,
+        "commit_count": 5
+    },
+    {
+        "year_month_str": "2012-03",
+        "unique_contributors": 1,
+        "commit_count": 6
+    },
+    {
+        "year_month_str": "2012-04",
+        "unique_contributors": 1,
+        "commit_count": 17
+    },
+    {
+        "year_month_str": "2012-05",
+        "unique_contributors": 1,
+        "commit_count": 12
+    },
+    {
+        "year_month_str": "2012-06",
+        "unique_contributors": 2,
+        "commit_count": 10
+    },
+    {
+        "year_month_str": "2012-07",
+        "unique_contributors": 1,
+        "commit_count": 5
+    },
+    {
+        "year_month_str": "2012-08",
+        "unique_contributors": 2,
+        "commit_count": 29
+    },
+    {
+        "year_month_str": "2012-09",
+        "unique_contributors": 2,
+        "commit_count": 5
+    },
+    {
+        "year_month_str": "2012-10",
+        "unique_contributors": 1,
+        "commit_count": 9
+    },
+    {
+        "year_month_str": "2012-11",
+        "unique_contributors": 1,
+        "commit_count": 5
+    },
+    {
+        "year_month_str": "2012-12",
+        "unique_contributors": 1,
+        "commit_count": 17
+    },
+    {
+        "year_month_str": "2013-01",
+        "unique_contributors": 2,
+        "commit_count": 33
+    },
+    {
+        "year_month_str": "2013-02",
+        "unique_contributors": 1,
+        "commit_count": 23
+    },
+    {
+        "year_month_str": "2013-03",
+        "unique_contributors": 2,
+        "commit_count": 9
+    },
+    {
+        "year_month_str": "2013-04",
+        "unique_contributors": 2,
+        "commit_count": 21
+    },
+    {
+        "year_month_str": "2013-05",
+        "unique_contributors": 1,
+        "commit_count": 11
+    },
+    {
+        "year_month_str": "2013-06",
+        "unique_contributors": 1,
+        "commit_count": 8
+    },
+    {
+        "year_month_str": "2013-07",
+        "unique_contributors": 1,
+        "commit_count": 2
+    },
+    {
+        "year_month_str": "2013-09",
+        "unique_contributors": 3,
+        "commit_count": 8
+    },
+    {
+        "year_month_str": "2013-10",
+        "unique_contributors": 2,
+        "commit_count": 4
+    },
+    {
+        "year_month_str": "2013-11",
+        "unique_contributors": 2,
+        "commit_count": 9
+    },
+    {
+        "year_month_str": "2013-12",
         "unique_contributors": 1,
         "commit_count": 1
+    },
+    {
+        "year_month_str": "2014-01",
+        "unique_contributors": 2,
+        "commit_count": 17
+    },
+    {
+        "year_month_str": "2014-03",
+        "unique_contributors": 3,
+        "commit_count": 5
+    },
+    {
+        "year_month_str": "2014-04",
+        "unique_contributors": 2,
+        "commit_count": 11
+    },
+    {
+        "year_month_str": "2014-05",
+        "unique_contributors": 1,
+        "commit_count": 5
+    },
+    {
+        "year_month_str": "2014-07",
+        "unique_contributors": 3,
+        "commit_count": 5
+    },
+    {
+        "year_month_str": "2014-08",
+        "unique_contributors": 1,
+        "commit_count": 3
+    },
+    {
+        "year_month_str": "2014-09",
+        "unique_contributors": 1,
+        "commit_count": 3
+    },
+    {
+        "year_month_str": "2014-11",
+        "unique_contributors": 1,
+        "commit_count": 1
+    },
+    {
+        "year_month_str": "2014-12",
+        "unique_contributors": 2,
+        "commit_count": 3
+    },
+    {
+        "year_month_str": "2015-02",
+        "unique_contributors": 2,
+        "commit_count": 7
+    },
+    {
+        "year_month_str": "2015-07",
+        "unique_contributors": 2,
+        "commit_count": 2
+    },
+    {
+        "year_month_str": "2015-08",
+        "unique_contributors": 2,
+        "commit_count": 3
+    },
+    {
+        "year_month_str": "2015-09",
+        "unique_contributors": 2,
+        "commit_count": 2
+    },
+    {
+        "year_month_str": "2015-10",
+        "unique_contributors": 3,
+        "commit_count": 5
+    },
+    {
+        "year_month_str": "2015-11",
+        "unique_contributors": 1,
+        "commit_count": 2
+    },
+    {
+        "year_month_str": "2015-12",
+        "unique_contributors": 1,
+        "commit_count": 3
+    },
+    {
+        "year_month_str": "2016-01",
+        "unique_contributors": 2,
+        "commit_count": 31
+    },
+    {
+        "year_month_str": "2016-02",
+        "unique_contributors": 2,
+        "commit_count": 2
+    },
+    {
+        "year_month_str": "2016-03",
+        "unique_contributors": 2,
+        "commit_count": 11
+    },
+    {
+        "year_month_str": "2016-04",
+        "unique_contributors": 1,
+        "commit_count": 21
+    },
+    {
+        "year_month_str": "2016-05",
+        "unique_contributors": 2,
+        "commit_count": 3
+    },
+    {
+        "year_month_str": "2016-06",
+        "unique_contributors": 1,
+        "commit_count": 1
+    },
+    {
+        "year_month_str": "2016-07",
+        "unique_contributors": 2,
+        "commit_count": 2
+    },
+    {
+        "year_month_str": "2016-08",
+        "unique_contributors": 1,
+        "commit_count": 1
+    },
+    {
+        "year_month_str": "2016-09",
+        "unique_contributors": 2,
+        "commit_count": 4
+    },
+    {
+        "year_month_str": "2016-10",
+        "unique_contributors": 3,
+        "commit_count": 12
+    },
+    {
+        "year_month_str": "2017-01",
+        "unique_contributors": 3,
+        "commit_count": 11
+    },
+    {
+        "year_month_str": "2017-02",
+        "unique_contributors": 2,
+        "commit_count": 3
+    },
+    {
+        "year_month_str": "2017-03",
+        "unique_contributors": 1,
+        "commit_count": 1
+    },
+    {
+        "year_month_str": "2017-04",
+        "unique_contributors": 2,
+        "commit_count": 5
+    },
+    {
+        "year_month_str": "2017-06",
+        "unique_contributors": 2,
+        "commit_count": 2
+    },
+    {
+        "year_month_str": "2017-08",
+        "unique_contributors": 2,
+        "commit_count": 4
+    },
+    {
+        "year_month_str": "2017-10",
+        "unique_contributors": 1,
+        "commit_count": 1
+    },
+    {
+        "year_month_str": "2018-02",
+        "unique_contributors": 1,
+        "commit_count": 1
+    },
+    {
+        "year_month_str": "2018-04",
+        "unique_contributors": 1,
+        "commit_count": 1
+    },
+    {
+        "year_month_str": "2018-07",
+        "unique_contributors": 1,
+        "commit_count": 1
+    },
+    {
+        "year_month_str": "2018-11",
+        "unique_contributors": 1,
+        "commit_count": 3
+    },
+    {
+        "year_month_str": "2019-05",
+        "unique_contributors": 1,
+        "commit_count": 1
+    },
+    {
+        "year_month_str": "2019-06",
+        "unique_contributors": 1,
+        "commit_count": 1
+    },
+    {
+        "year_month_str": "2019-08",
+        "unique_contributors": 1,
+        "commit_count": 1
+    },
+    {
+        "year_month_str": "2019-11",
+        "unique_contributors": 3,
+        "commit_count": 7
+    },
+    {
+        "year_month_str": "2019-12",
+        "unique_contributors": 3,
+        "commit_count": 4
+    },
+    {
+        "year_month_str": "2020-01",
+        "unique_contributors": 2,
+        "commit_count": 6
+    },
+    {
+        "year_month_str": "2020-03",
+        "unique_contributors": 3,
+        "commit_count": 9
+    },
+    {
+        "year_month_str": "2020-04",
+        "unique_contributors": 2,
+        "commit_count": 2
+    },
+    {
+        "year_month_str": "2020-05",
+        "unique_contributors": 2,
+        "commit_count": 2
+    },
+    {
+        "year_month_str": "2020-06",
+        "unique_contributors": 3,
+        "commit_count": 4
+    },
+    {
+        "year_month_str": "2020-12",
+        "unique_contributors": 1,
+        "commit_count": 1
+    },
+    {
+        "year_month_str": "2021-01",
+        "unique_contributors": 2,
+        "commit_count": 3
+    },
+    {
+        "year_month_str": "2021-02",
+        "unique_contributors": 1,
+        "commit_count": 1
+    },
+    {
+        "year_month_str": "2021-05",
+        "unique_contributors": 4,
+        "commit_count": 7
+    },
+    {
+        "year_month_str": "2021-06",
+        "unique_contributors": 2,
+        "commit_count": 3
+    },
+    {
+        "year_month_str": "2021-09",
+        "unique_contributors": 2,
+        "commit_count": 2
+    },
+    {
+        "year_month_str": "2021-11",
+        "unique_contributors": 2,
+        "commit_count": 4
+    },
+    {
+        "year_month_str": "2022-01",
+        "unique_contributors": 1,
+        "commit_count": 1
+    },
+    {
+        "year_month_str": "2022-02",
+        "unique_contributors": 1,
+        "commit_count": 1
+    },
+    {
+        "year_month_str": "2022-03",
+        "unique_contributors": 1,
+        "commit_count": 3
+    },
+    {
+        "year_month_str": "2022-05",
+        "unique_contributors": 4,
+        "commit_count": 5
+    },
+    {
+        "year_month_str": "2022-06",
+        "unique_contributors": 1,
+        "commit_count": 1
+    },
+    {
+        "year_month_str": "2022-09",
+        "unique_contributors": 1,
+        "commit_count": 1
+    },
+    {
+        "year_month_str": "2023-05",
+        "unique_contributors": 3,
+        "commit_count": 3
+    },
+    {
+        "year_month_str": "2023-12",
+        "unique_contributors": 2,
+        "commit_count": 2
+    },
+    {
+        "year_month_str": "2024-03",
+        "unique_contributors": 5,
+        "commit_count": 7
+    },
+    {
+        "year_month_str": "2024-04",
+        "unique_contributors": 2,
+        "commit_count": 2
+    },
+    {
+        "year_month_str": "2025-03",
+        "unique_contributors": 2,
+        "commit_count": 2
+    },
+    {
+        "year_month_str": "2025-04",
+        "unique_contributors": 1,
+        "commit_count": 1
+    },
+    {
+        "year_month_str": "2025-07",
+        "unique_contributors": 1,
+        "commit_count": 1
+    },
+    {
+        "year_month_str": "2025-09",
+        "unique_contributors": 1,
+        "commit_count": 1
+    },
+    {
+        "year_month_str": "2025-10",
+        "unique_contributors": 3,
+        "commit_count": 6
+    },
+    {
+        "year_month_str": "2025-12",
+        "unique_contributors": 2,
+        "commit_count": 2
+    },
+    {
+        "year_month_str": "2026-01",
+        "unique_contributors": 1,
+        "commit_count": 6
+    },
+    {
+        "year_month_str": "2026-02",
+        "unique_contributors": 1,
+        "commit_count": 1
+    },
+    {
+        "year_month_str": "2026-08",
+        "unique_contributors": 1,
+        "commit_count": 1
+    },
+    {
+        "year_month_str": "2026-09",
+        "unique_contributors": 7,
+        "commit_count": 17
     }
 ]
