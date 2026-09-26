@@ -30,7 +30,7 @@ for nome, caminho in REPOS.items():
 
     for commit in commits:
         dados.append({
-            'author': commit.author.name, 
+            'author': commit.author.name,
             'date': commit.committed_datetime
         })
     if not dados:
