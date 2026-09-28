@@ -1,0 +1,114 @@
+{
+    "repositorio": "octomap",
+    "metrica": "Taxa de Retenção de Contribuidores (Ano a Ano)",
+    "dados_anuais": [
+        {
+            "ano": 2009,
+            "total_contribuidores": 2,
+            "contribuidores_retidos_ano_seguinte": 2,
+            "taxa_retencao_percentual": 100.0
+        },
+        {
+            "ano": 2010,
+            "total_contribuidores": 4,
+            "contribuidores_retidos_ano_seguinte": 3,
+            "taxa_retencao_percentual": 75.0
+        },
+        {
+            "ano": 2011,
+            "total_contribuidores": 4,
+            "contribuidores_retidos_ano_seguinte": 3,
+            "taxa_retencao_percentual": 75.0
+        },
+        {
+            "ano": 2012,
+            "total_contribuidores": 3,
+            "contribuidores_retidos_ano_seguinte": 2,
+            "taxa_retencao_percentual": 66.67
+        },
+        {
+            "ano": 2013,
+            "total_contribuidores": 7,
+            "contribuidores_retidos_ano_seguinte": 3,
+            "taxa_retencao_percentual": 42.86
+        },
+        {
+            "ano": 2014,
+            "total_contribuidores": 7,
+            "contribuidores_retidos_ano_seguinte": 1,
+            "taxa_retencao_percentual": 14.29
+        },
+        {
+            "ano": 2015,
+            "total_contribuidores": 7,
+            "contribuidores_retidos_ano_seguinte": 1,
+            "taxa_retencao_percentual": 14.29
+        },
+        {
+            "ano": 2016,
+            "total_contribuidores": 9,
+            "contribuidores_retidos_ano_seguinte": 2,
+            "taxa_retencao_percentual": 22.22
+        },
+        {
+            "ano": 2017,
+            "total_contribuidores": 7,
+            "contribuidores_retidos_ano_seguinte": 2,
+            "taxa_retencao_percentual": 28.57
+        },
+        {
+            "ano": 2018,
+            "total_contribuidores": 4,
+            "contribuidores_retidos_ano_seguinte": 1,
+            "taxa_retencao_percentual": 25.0
+        },
+        {
+            "ano": 2019,
+            "total_contribuidores": 7,
+            "contribuidores_retidos_ano_seguinte": 2,
+            "taxa_retencao_percentual": 28.57
+        },
+        {
+            "ano": 2020,
+            "total_contribuidores": 9,
+            "contribuidores_retidos_ano_seguinte": 2,
+            "taxa_retencao_percentual": 22.22
+        },
+        {
+            "ano": 2021,
+            "total_contribuidores": 6,
+            "contribuidores_retidos_ano_seguinte": 2,
+            "taxa_retencao_percentual": 33.33
+        },
+        {
+            "ano": 2022,
+            "total_contribuidores": 7,
+            "contribuidores_retidos_ano_seguinte": 1,
+            "taxa_retencao_percentual": 14.29
+        },
+        {
+            "ano": 2023,
+            "total_contribuidores": 5,
+            "contribuidores_retidos_ano_seguinte": 1,
+            "taxa_retencao_percentual": 20.0
+        },
+        {
+            "ano": 2024,
+            "total_contribuidores": 7,
+            "contribuidores_retidos_ano_seguinte": 1,
+            "taxa_retencao_percentual": 14.29
+        },
+        {
+            "ano": 2025,
+            "total_contribuidores": 7,
+            "contribuidores_retidos_ano_seguinte": 4,
+            "taxa_retencao_percentual": 57.14
+        },
+        {
+            "ano": 2026,
+            "total_contribuidores": 7,
+            "contribuidores_retidos_ano_seguinte": 0,
+            "taxa_retencao_percentual": null
+        }
+    ]
+}
