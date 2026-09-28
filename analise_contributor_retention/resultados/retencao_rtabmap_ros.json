@@ -23,20 +23,20 @@
         {
             "ano": 2014,
             "total_contribuidores": 3,
-            "contribuidores_retidos_ano_seguinte": 2,
-            "taxa_retencao_percentual": 66.67
+            "contribuidores_retidos_ano_seguinte": 1,
+            "taxa_retencao_percentual": 33.33
         },
         {
             "ano": 2015,
-            "total_contribuidores": 9,
-            "contribuidores_retidos_ano_seguinte": 2,
-            "taxa_retencao_percentual": 22.22
-        },
-        {
-            "ano": 2016,
             "total_contribuidores": 7,
             "contribuidores_retidos_ano_seguinte": 1,
             "taxa_retencao_percentual": 14.29
+        },
+        {
+            "ano": 2016,
+            "total_contribuidores": 6,
+            "contribuidores_retidos_ano_seguinte": 1,
+            "taxa_retencao_percentual": 16.67
         },
         {
             "ano": 2017,
@@ -64,9 +64,9 @@
         },
         {
             "ano": 2021,
-            "total_contribuidores": 10,
+            "total_contribuidores": 9,
             "contribuidores_retidos_ano_seguinte": 2,
-            "taxa_retencao_percentual": 20.0
+            "taxa_retencao_percentual": 22.22
         },
         {
             "ano": 2022,

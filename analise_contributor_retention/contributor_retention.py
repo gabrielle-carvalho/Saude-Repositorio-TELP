@@ -33,8 +33,13 @@ for nome, caminho in REPOS.items():
     
     dados = []
     for commit in commits:
+        # trata email para minúsculas para unificar variações
+        email = commit.author.email.lower().strip() if commit.author.email else "desconhecido"
+        name = commit.author.name.strip() if commit.author.name else "Desconhecido"
+        
         dados.append({
-            'author': commit.author.name,
+            'author_id': email,  # Identificador único
+            'author_name': name, # Mantido para registro
             'date': commit.committed_datetime
         })
 
@@ -47,8 +52,8 @@ for nome, caminho in REPOS.items():
     df['date'] = pd.to_datetime(df['date'], errors='coerce', utc=True)
     df['year'] = df['date'].dt.year
 
-    # Extrai as duplas únicas de (ano, autor) para saber quem contribuiu em cada ano
-    df_unico = df[['year', 'author']].drop_duplicates()
+    # Agrupamento por email para eliminar duplicações por variações de nome
+    df_unico = df[['year', 'author_id']].drop_duplicates()
 
     # Ordena cronologicamente os anos com atividade
     anos = sorted(df_unico['year'].dropna().unique())
@@ -61,8 +66,8 @@ for nome, caminho in REPOS.items():
         ano_seguinte = anos[i+1]
 
         # Conjunto de autores do ano Y e Y+1
-        autores_atual = set(df_unico[df_unico['year'] == ano_atual]['author'])
-        autores_seguinte = set(df_unico[df_unico['year'] == ano_seguinte]['author'])
+        autores_atual = set(df_unico[df_unico['year'] == ano_atual]['author_id'])
+        autores_seguinte = set(df_unico[df_unico['year'] == ano_seguinte]['author_id'])
 
         # Intersecção: quem estava no ano atual E no ano seguinte
         autores_retidos = autores_atual.intersection(autores_seguinte)
@@ -82,7 +87,7 @@ for nome, caminho in REPOS.items():
 
     # Tratamento do último ano do projeto (não tem "ano seguinte" para comparar)
     ultimo_ano = anos[-1]
-    total_ultimo = len(set(df_unico[df_unico['year'] == ultimo_ano]['author']))
+    total_ultimo = len(set(df_unico[df_unico['year'] == ultimo_ano]['author_id']))
     resultados_anuais.append({
         "ano": int(ultimo_ano),
         "total_contribuidores": total_ultimo,

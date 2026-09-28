@@ -29,14 +29,14 @@
         {
             "ano": 2013,
             "total_contribuidores": 7,
-            "contribuidores_retidos_ano_seguinte": 3,
-            "taxa_retencao_percentual": 42.86
+            "contribuidores_retidos_ano_seguinte": 4,
+            "taxa_retencao_percentual": 57.14
         },
         {
             "ano": 2014,
-            "total_contribuidores": 7,
-            "contribuidores_retidos_ano_seguinte": 1,
-            "taxa_retencao_percentual": 14.29
+            "total_contribuidores": 8,
+            "contribuidores_retidos_ano_seguinte": 0,
+            "taxa_retencao_percentual": 0.0
         },
         {
             "ano": 2015,
@@ -46,9 +46,9 @@
         },
         {
             "ano": 2016,
-            "total_contribuidores": 9,
+            "total_contribuidores": 11,
             "contribuidores_retidos_ano_seguinte": 2,
-            "taxa_retencao_percentual": 22.22
+            "taxa_retencao_percentual": 18.18
         },
         {
             "ano": 2017,
@@ -65,8 +65,8 @@
         {
             "ano": 2019,
             "total_contribuidores": 7,
-            "contribuidores_retidos_ano_seguinte": 2,
-            "taxa_retencao_percentual": 28.57
+            "contribuidores_retidos_ano_seguinte": 1,
+            "taxa_retencao_percentual": 14.29
         },
         {
             "ano": 2020,
@@ -76,9 +76,9 @@
         },
         {
             "ano": 2021,
-            "total_contribuidores": 6,
+            "total_contribuidores": 7,
             "contribuidores_retidos_ano_seguinte": 2,
-            "taxa_retencao_percentual": 33.33
+            "taxa_retencao_percentual": 28.57
         },
         {
             "ano": 2022,
@@ -100,9 +100,9 @@
         },
         {
             "ano": 2025,
-            "total_contribuidores": 7,
-            "contribuidores_retidos_ano_seguinte": 4,
-            "taxa_retencao_percentual": 57.14
+            "total_contribuidores": 8,
+            "contribuidores_retidos_ano_seguinte": 5,
+            "taxa_retencao_percentual": 62.5
         },
         {
             "ano": 2026,
