@@ -1,0 +1,67 @@
+{
+    "repositorio": "rtabmap_ros",
+    "total_commits": 3657,
+    "bus_factor_50_porcento": 1,
+    "top_contribuidores": [
+        {
+            "author": "matlabbe",
+            "commit_count": 3196,
+            "cumulative_sum": 3196,
+            "cumulative_percentage": 0.8739403882964178
+        },
+        {
+            "author": "Mathieu Labbe",
+            "commit_count": 317,
+            "cumulative_sum": 3513,
+            "cumulative_percentage": 0.9606234618539786
+        },
+        {
+            "author": "Mathieu Labbé",
+            "commit_count": 24,
+            "cumulative_sum": 3537,
+            "cumulative_percentage": 0.9671862182116489
+        },
+        {
+            "author": "Jean-Baptiste Passot",
+            "commit_count": 16,
+            "cumulative_sum": 3553,
+            "cumulative_percentage": 0.9715613891167624
+        },
+        {
+            "author": "Tim Clephas",
+            "commit_count": 11,
+            "cumulative_sum": 3564,
+            "cumulative_percentage": 0.9745693191140279
+        },
+        {
+            "author": "Lucas Walter",
+            "commit_count": 6,
+            "cumulative_sum": 3570,
+            "cumulative_percentage": 0.9762100082034455
+        },
+        {
+            "author": "Di Zeng",
+            "commit_count": 6,
+            "cumulative_sum": 3576,
+            "cumulative_percentage": 0.977850697292863
+        },
+        {
+            "author": "Oleg Sinyavskiy",
+            "commit_count": 6,
+            "cumulative_sum": 3582,
+            "cumulative_percentage": 0.9794913863822805
+        },
+        {
+            "author": "bibarz",
+            "commit_count": 5,
+            "cumulative_sum": 3587,
+            "cumulative_percentage": 0.9808586272901285
+        },
+        {
+            "author": "JRombouts",
+            "commit_count": 5,
+            "cumulative_sum": 3592,
+            "cumulative_percentage": 0.9822258681979765
+        }
+    ]
+}
